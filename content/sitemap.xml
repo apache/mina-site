@@ -458,6 +458,11 @@
   </url>
   
   <url>
+    <loc>https://mina.apache.org/sshd-project/download_2.21.0.html</loc>
+    <lastmod>2026-12-15T16:32:37+01:00</lastmod>
+  </url>
+  
+  <url>
     <loc>https://mina.apache.org/sshd-project/download_2.3.0.html</loc>
     <lastmod>2026-04-06T22:44:39+02:00</lastmod>
   </url>
@@ -689,7 +694,7 @@
   
   <url>
     <loc>https://mina.apache.org/downloads-sshd.html</loc>
-    <lastmod>2026-10-28T21:50:17+01:00</lastmod>
+    <lastmod>2026-12-15T16:32:37+01:00</lastmod>
   </url>
   
   <url>
@@ -1034,7 +1039,7 @@
   
   <url>
     <loc>https://mina.apache.org/sshd-project/downloads.html</loc>
-    <lastmod>2026-10-28T21:50:17+01:00</lastmod>
+    <lastmod>2026-12-15T16:32:37+01:00</lastmod>
   </url>
   
   <url>
@@ -1074,7 +1079,7 @@
   
   <url>
     <loc>https://mina.apache.org/sshd-project.html</loc>
-    <lastmod>2026-10-28T21:50:17+01:00</lastmod>
+    <lastmod>2026-12-15T16:32:37+01:00</lastmod>
   </url>
   
   <url>

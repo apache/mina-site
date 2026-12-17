@@ -486,6 +486,15 @@ Major Code Re-factoring None; this is a patch release.</description>
     </item>
     
     <item>
+      <title>Apache SSHD 2.21.0 Release</title>
+      <link>https://mina.apache.org/sshd-project/download_2.21.0.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://mina.apache.org/sshd-project/download_2.21.0.html</guid>
+      <description>Overview Bug Fixes  GH-397 SFTP: handle trailing slashes in directory names in mkdirand rmdir. GH-742 Fix SFTP for NOFOLLOW_LINKS on operating systems other than Linux. GH-929 Load heartbeat properties when heartbeats are started in ClientConnectionService.startHeartBeat(). GH-935 SttySupport: use Locale.ROOT when matching pty mode names, so that stty -a output is parsed correctly under Turkish and other locales with non-ASCII case mappings. Fix a rare race in key exchanges.  New Features None.</description>
+    </item>
+    
+    <item>
       <title>Apache SSHD 2.3.0 Release</title>
       <link>https://mina.apache.org/sshd-project/download_2.3.0.html</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -656,8 +665,8 @@ This release is archived and is no longer supported.</description>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
       <guid>https://mina.apache.org/sshd-project/downloads.html</guid>
-      <description>Latest SSHD Release: 2.20.1 The latest release is the SSHD 2.20.1 release. See the release notes.
- Source distributions:  Apache Mina SSHD 2.20.1 Sources (.tar.gz) PGP SHA512 Apache Mina SSHD 2.20.1 Sources (.zip) PGP SHA512   Binary distributions:  Apache Mina SSHD 2.20.1 Binary (.tar.gz) PGP SHA512 Apache Mina SSHD 2.20.1 Binary (.zip) PGP SHA512    See also Verifying Releases.
+      <description>Latest SSHD Release: 2.21.0 The latest release is the SSHD 2.21.0 release. See the release notes.
+ Source distributions:  Apache Mina SSHD 2.21.0 Sources (.tar.gz) PGP SHA512 Apache Mina SSHD 2.21.0 Sources (.zip) PGP SHA512   Binary distributions:  Apache Mina SSHD 2.21.0 Binary (.tar.gz) PGP SHA512 Apache Mina SSHD 2.21.0 Binary (.zip) PGP SHA512    See also Verifying Releases.
 Development Snapshots You can build the latest version from sources.</description>
     </item>
     
