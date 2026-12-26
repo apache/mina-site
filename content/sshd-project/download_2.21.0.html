@@ -101,6 +101,15 @@
 <li><a href="https://github.com/apache/mina-sshd/issues/935">GH-935</a> <code>SttySupport</code>: use <code>Locale.ROOT</code> when matching pty mode names, so that <code>stty -a</code> output is parsed correctly under Turkish and other locales with non-ASCII case mappings.</li>
 <li>Fix a rare race in key exchanges.</li>
 </ul>
+<p>** Security Fixes **</p>
+<ul>
+<li>Fix server-side <code>gssapi-with-mic</code> authentication. Resolves <a href="https://www.cve.org/CVERecord?id=CVE-2026-113878">CVE-2026-113878</a>, <a href="https://lists.apache.org/thread.html/0hncjno6gv5j8wh0rjly8o51fk35z9ht">announced</a> 2026-12-26.</li>
+<li>Fix file handle leak in SFTP error path. Resolves <a href="https://www.cve.org/CVERecord?id=CVE-2026-120321">CVE-2026-120321</a>, <a href="https://lists.apache.org/thread.html/svgor2g2kv2crcbb2v6k7y7x1otym9so">announced</a> 2026-12-26.</li>
+<li>Fix a possible server-side OOM in SCP: limit command length in the limited shell provided for WinSCP. Resolves <a href="https://www.cve.org/CVERecord?id=CVE-2026-124322">CVE-2026-124322</a>, <a href="https://lists.apache.org/thread.html/cddjp7jd4fnhf5o7167lrgs8rt6d7gjy">announced</a> 2026-12-26.</li>
+<li>Improve reading the peer&rsquo;s identification string. Resolves <a href="https://www.cve.org/CVERecord?id=CVE-2026-133125">CVE-2026-133125</a>, <a href="https://lists.apache.org/thread.html/8c6cqfktgpsxko4v5t1d9wdtx2cqvf8x">announced</a> 2026-12-26.</li>
+<li>Reject <code>SSH_MSG_SERVICE_REQUEST</code> for an already running service. Resolves <a href="https://www.cve.org/CVERecord?id=CVE-2026-145781">CVE-2026-145781</a>, <a href="https://lists.apache.org/thread.html/ccszbrcwxtlfpokbzv7z5x9rz78b39bg">announced</a> 2026-12-26.</li>
+<li>Accept service requests only after the initial key exchange is done. Resolves <a href="https://www.cve.org/CVERecord?id=CVE-2026-147699">CVE-2026-147699</a>, <a href="https://lists.apache.org/thread.html/cr74q5ymsylkcn5nk9rdgldr7nwglksx">announced</a> 2026-12-26.</li>
+</ul>
 <h2 id="new-features">New Features</h2>
 <p>None.</p>
 <h2 id="potential-compatibility-issues">Potential Compatibility Issues</h2>
